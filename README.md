@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2500&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=Initializing+profile...;Loading+curlcode.dev...;Full+Stack+Developer;"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2500&pause=1000&color=00FF41&center=true&vCenter=true&width=700&lines=Loading+curlcode.dev;Initializing+profile...;Dzackiyansyah;Bachelor+of+Informatics+Engineering;Full+Stack+Developer;Shopify+Theme+Developer"/>
 
 </div>
 
@@ -16,7 +16,7 @@ Based in : Banda Aceh
 
 
 ```
-<h3>Things I code with</h3>
+<h3>Languages & Tools</h3>
 
 <p>
   <img alt="JavaScript" src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
