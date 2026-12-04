@@ -62,9 +62,13 @@ Based in : Banda Aceh
 <div align="center">
 
 ```bash
-> Building.
-> Learning.
-> Improving every commit.
+┌──(curlcode@github)-[~]
+└─$ echo $MOTIVATION
+
+Build.
+Learn.
+Ship.
+Repeat.
 ```
 
 </div>
