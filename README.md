@@ -59,7 +59,7 @@ Based in : Banda Aceh
 
 ---
 
-<div align="center">
+
 
 ```bash
 ┌──(curlcode@github)-[~]
@@ -71,4 +71,4 @@ Ship.
 Repeat.
 ```
 
-</div>
+
