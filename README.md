@@ -65,10 +65,6 @@ Based in : Banda Aceh
 ┌──(curlcode@github)-[~]
 └─$ echo $system_status
 
-Learn.
-┌──(curlcode@github)-[~]
-└─$ echo $MOTIVATION
-
 Build.
 Learn.
 Ship.
