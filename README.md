@@ -63,11 +63,16 @@ Based in : Banda Aceh
 
 ```bash
 ┌──(curlcode@github)-[~]
+└─$ echo $system_status
+
+Learn.
+┌──(curlcode@github)-[~]
 └─$ echo $MOTIVATION
 
 Build.
 Learn.
 Ship.
+Improving
 Repeat.
 ```
 
